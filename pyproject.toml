@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cdindex2-parser"
-version = "1.0.0"
+version = "1.0.0.post1"
 description = "Parse CD Index 2 IDX/FILE files into CSV/JSON"
-authors = [{name = "Chris K.Y. Fung", email = "chris@example.com"}]
+authors = [{name = "Chris K.Y. Fung", email = "8746768+chriskyfung@users.noreply.github.com"}]
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICEN[CS]E*"]
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
