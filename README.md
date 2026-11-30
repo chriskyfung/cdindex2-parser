@@ -5,7 +5,7 @@
 [![PyPI](https://img.shields.io/pypi/v/cdindex2-parser)](https://pypi.org/project/cdindex2-parser/)
 [![Python Versions](https://img.shields.io/pypi/pyversions/cdindex2-parser)](https://pypi.org/project/cdindex2-parser/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/chriskyfung/cdindex2-parser/blob/main/LICENSE)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/chriskyfung/cdindex2-parser)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue?labelColor=black)](https://deepwiki.com/chriskyfung/cdindex2-parser)
 
 **CD Index 2 Parser** converts legacy `*.IDX` and `*.FILE` files from CD Index 2 (光碟索引大師) into modern CSV/JSON formats, preserving the full file tree structure, sizes, and modification timestamps.
 
