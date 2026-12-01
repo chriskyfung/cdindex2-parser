@@ -1,9 +1,11 @@
 # CD Index 2 Parser
 
+[![PyPI](https://img.shields.io/pypi/v/cdindex2-parser)](https://pypi.org/project/cdindex2-parser/)
+[![PyPI Downloads](https://static.pepy.tech/personalized-badge/cdindex2-parser?period=total&units=INTERNATIONAL_SYSTEM&left_color=BLACK&right_color=GREEN&left_text=downloads)](https://pepy.tech/projects/cdindex2-parser)
+[![Python Versions](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fchriskyfung%2FInstapaperScraper%2Frefs%2Fheads%2Fmaster%2Fpyproject.toml)](https://pypi.org/project/cdindex2-parser/)
+[![Ruff](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fastral-sh%2Fruff%2Fmain%2Fassets%2Fbadge%2Fv2.json)](https://github.com/astral-sh/ruff)
 [![codecov](https://codecov.io/gh/chriskyfung/cdindex2-parser/graph/badge.svg?token=AHQ1APGM2W)](https://codecov.io/gh/chriskyfung/cdindex2-parser)
 [![CI](https://github.com/chriskyfung/cdindex2-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/chriskyfung/cdindex2-parser/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/cdindex2-parser)](https://pypi.org/project/cdindex2-parser/)
-[![Python Versions](https://img.shields.io/pypi/pyversions/cdindex2-parser)](https://pypi.org/project/cdindex2-parser/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/chriskyfung/cdindex2-parser/blob/main/LICENSE)
 [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue?labelColor=black)](https://deepwiki.com/chriskyfung/cdindex2-parser)
 
